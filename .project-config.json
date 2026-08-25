@@ -1,0 +1,34 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {},
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/MUa2RdyYy72BTq2x2ap2QG.git",
+    "expiration": "2026-08-22T13:07:11.352Z",
+    "token": "art_v2_x_497dc52e661b3de6c93dddf67a8d0771dc7fbe90?expires=1787404031",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "sakaliba-source",
+  "path": "/home/ubuntu/sakaliba-source",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "Z2mZEARWRAiMGoKPaiyyey",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "H6zBaCnzKabRoSA9NxQrYU",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "Jan Kartusek",
+    "OWNER_OPEN_ID": "Ff8GLiiU7WtSCvNkdpygLx",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "ab3790c3-b852-4733-ab4f-aabd3fd810c1",
+    "VITE_APP_ID": "MUa2RdyYy72BTq2x2ap2QG",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Sakaliba Website Source",
+    "VITE_FRONTEND_FORGE_API_KEY": "g3uArt2FDogJdzMCsiEhPv",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}
